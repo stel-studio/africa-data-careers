@@ -1,0 +1,1528 @@
+{
+  "countries": [
+    [
+      "Afrique du Sud",
+      "South Africa",
+      "cape town|johannesburg|pretoria|durban|stellenbosch",
+      "Afrique"
+    ],
+    [
+      "Algérie",
+      "Algeria",
+      "algiers|oran",
+      "Afrique"
+    ],
+    [
+      "Angola",
+      "Angola",
+      "luanda",
+      "Afrique"
+    ],
+    [
+      "Bénin",
+      "Benin",
+      "cotonou",
+      "Afrique"
+    ],
+    [
+      "Botswana",
+      "Botswana",
+      "gaborone",
+      "Afrique"
+    ],
+    [
+      "Burkina Faso",
+      "Burkina Faso",
+      "ouagadougou",
+      "Afrique"
+    ],
+    [
+      "Burundi",
+      "Burundi",
+      "bujumbura",
+      "Afrique"
+    ],
+    [
+      "Cabo Verde",
+      "Cape Verde",
+      "cabo verde|praia",
+      "Afrique"
+    ],
+    [
+      "Cameroun",
+      "Cameroon",
+      "douala|yaounde|buea",
+      "Afrique"
+    ],
+    [
+      "Comores",
+      "Comoros",
+      "moroni",
+      "Afrique"
+    ],
+    [
+      "Congo",
+      "Republic of the Congo",
+      "brazzaville|pointe.noire|congo republic",
+      "Afrique"
+    ],
+    [
+      "Côte d’Ivoire",
+      "Côte d'Ivoire",
+      "ivory coast|cote d.ivoire|abidjan",
+      "Afrique"
+    ],
+    [
+      "Djibouti",
+      "Djibouti",
+      "",
+      "Afrique"
+    ],
+    [
+      "Égypte",
+      "Egypt",
+      "cairo|alexandria",
+      "Afrique"
+    ],
+    [
+      "Érythrée",
+      "Eritrea",
+      "asmara",
+      "Afrique"
+    ],
+    [
+      "Eswatini",
+      "Eswatini",
+      "swaziland|mbabane",
+      "Afrique"
+    ],
+    [
+      "Éthiopie",
+      "Ethiopia",
+      "addis ababa",
+      "Afrique"
+    ],
+    [
+      "Gabon",
+      "Gabon",
+      "libreville",
+      "Afrique"
+    ],
+    [
+      "Gambie",
+      "Gambia",
+      "banjul",
+      "Afrique"
+    ],
+    [
+      "Ghana",
+      "Ghana",
+      "accra|kumasi",
+      "Afrique"
+    ],
+    [
+      "Guinée",
+      "Guinea",
+      "conakry",
+      "Afrique"
+    ],
+    [
+      "Guinée-Bissau",
+      "Guinea-Bissau",
+      "bissau",
+      "Afrique"
+    ],
+    [
+      "Guinée équatoriale",
+      "Equatorial Guinea",
+      "malabo",
+      "Afrique"
+    ],
+    [
+      "Kenya",
+      "Kenya",
+      "nairobi|mombasa",
+      "Afrique"
+    ],
+    [
+      "Lesotho",
+      "Lesotho",
+      "maseru",
+      "Afrique"
+    ],
+    [
+      "Liberia",
+      "Liberia",
+      "monrovia",
+      "Afrique"
+    ],
+    [
+      "Libye",
+      "Libya",
+      "tripoli",
+      "Afrique"
+    ],
+    [
+      "Madagascar",
+      "Madagascar",
+      "antananarivo",
+      "Afrique"
+    ],
+    [
+      "Malawi",
+      "Malawi",
+      "lilongwe",
+      "Afrique"
+    ],
+    [
+      "Mali",
+      "Mali",
+      "bamako",
+      "Afrique"
+    ],
+    [
+      "Maroc",
+      "Morocco",
+      "casablanca|rabat|marrakech|tanger",
+      "Afrique"
+    ],
+    [
+      "Maurice",
+      "Mauritius",
+      "port louis|maurice",
+      "Afrique"
+    ],
+    [
+      "Mauritanie",
+      "Mauritania",
+      "nouakchott",
+      "Afrique"
+    ],
+    [
+      "Mozambique",
+      "Mozambique",
+      "maputo",
+      "Afrique"
+    ],
+    [
+      "Namibie",
+      "Namibia",
+      "windhoek",
+      "Afrique"
+    ],
+    [
+      "Niger",
+      "Niger",
+      "niamey",
+      "Afrique"
+    ],
+    [
+      "Nigeria",
+      "Nigeria",
+      "lagos|abuja",
+      "Afrique"
+    ],
+    [
+      "Ouganda",
+      "Uganda",
+      "kampala",
+      "Afrique"
+    ],
+    [
+      "RDC",
+      "Democratic Republic of the Congo",
+      "kinshasa|lubumbashi|drc|congo.kinshasa",
+      "Afrique"
+    ],
+    [
+      "République centrafricaine",
+      "Central African Republic",
+      "bangui",
+      "Afrique"
+    ],
+    [
+      "Rwanda",
+      "Rwanda",
+      "kigali",
+      "Afrique"
+    ],
+    [
+      "São Tomé-et-Príncipe",
+      "Sao Tome and Principe",
+      "sao tome",
+      "Afrique"
+    ],
+    [
+      "Sénégal",
+      "Senegal",
+      "dakar",
+      "Afrique"
+    ],
+    [
+      "Seychelles",
+      "Seychelles",
+      "victoria, seychelles",
+      "Afrique"
+    ],
+    [
+      "Sierra Leone",
+      "Sierra Leone",
+      "freetown",
+      "Afrique"
+    ],
+    [
+      "Somalie",
+      "Somalia",
+      "mogadishu",
+      "Afrique"
+    ],
+    [
+      "Soudan",
+      "Sudan",
+      "khartoum|port sudan",
+      "Afrique"
+    ],
+    [
+      "Soudan du Sud",
+      "South Sudan",
+      "juba",
+      "Afrique"
+    ],
+    [
+      "Tanzanie",
+      "Tanzania",
+      "dar es salaam|arusha",
+      "Afrique"
+    ],
+    [
+      "Tchad",
+      "Chad",
+      "ndjamena|n.djamena",
+      "Afrique"
+    ],
+    [
+      "Togo",
+      "Togo",
+      "lome",
+      "Afrique"
+    ],
+    [
+      "Tunisie",
+      "Tunisia",
+      "tunis|sfax|sousse",
+      "Afrique"
+    ],
+    [
+      "Zambie",
+      "Zambia",
+      "lusaka",
+      "Afrique"
+    ],
+    [
+      "Zimbabwe",
+      "Zimbabwe",
+      "harare",
+      "Afrique"
+    ],
+    [
+      "Allemagne",
+      "Germany",
+      "deutschland|berlin|munich|munchen|hamburg|frankfurt|cologne|koln|stuttgart|dusseldorf|bonn|leipzig|dresden|karlsruhe",
+      "Schengen"
+    ],
+    [
+      "Autriche",
+      "Austria",
+      "osterreich|vienna|wien|graz|salzburg",
+      "Schengen"
+    ],
+    [
+      "Belgique",
+      "Belgium",
+      "belgie|brussels|bruxelles|antwerp|anvers|ghent|gand|leuven|liege",
+      "Schengen"
+    ],
+    [
+      "Bulgarie",
+      "Bulgaria",
+      "sofia|plovdiv",
+      "Schengen"
+    ],
+    [
+      "Croatie",
+      "Croatia",
+      "zagreb|split",
+      "Schengen"
+    ],
+    [
+      "Danemark",
+      "Denmark",
+      "danmark|copenhagen|kobenhavn|aarhus",
+      "Schengen"
+    ],
+    [
+      "Espagne",
+      "Spain",
+      "espana|madrid|barcelona|valencia|seville|malaga|bilbao",
+      "Schengen"
+    ],
+    [
+      "Estonie",
+      "Estonia",
+      "tallinn|tartu",
+      "Schengen"
+    ],
+    [
+      "Finlande",
+      "Finland",
+      "helsinki|espoo|tampere",
+      "Schengen"
+    ],
+    [
+      "France",
+      "France",
+      "paris|lyon|toulouse|montpellier|bordeaux|lille|nantes|marseille|rennes|grenoble|strasbourg|nice|sophia antipolis|saclay",
+      "Schengen"
+    ],
+    [
+      "Grèce",
+      "Greece",
+      "athens|athenes|thessaloniki",
+      "Schengen"
+    ],
+    [
+      "Hongrie",
+      "Hungary",
+      "budapest",
+      "Schengen"
+    ],
+    [
+      "Islande",
+      "Iceland",
+      "reykjavik",
+      "Schengen"
+    ],
+    [
+      "Italie",
+      "Italy",
+      "italia|rome|roma|milan|milano|turin|torino|bologna|naples",
+      "Schengen"
+    ],
+    [
+      "Lettonie",
+      "Latvia",
+      "riga",
+      "Schengen"
+    ],
+    [
+      "Liechtenstein",
+      "Liechtenstein",
+      "vaduz",
+      "Schengen"
+    ],
+    [
+      "Lituanie",
+      "Lithuania",
+      "vilnius|kaunas",
+      "Schengen"
+    ],
+    [
+      "Luxembourg",
+      "Luxembourg",
+      "",
+      "Schengen"
+    ],
+    [
+      "Malte",
+      "Malta",
+      "valletta",
+      "Schengen"
+    ],
+    [
+      "Norvège",
+      "Norway",
+      "oslo|bergen|trondheim",
+      "Schengen"
+    ],
+    [
+      "Pays-Bas",
+      "Netherlands",
+      "nederland|amsterdam|rotterdam|utrecht|eindhoven|the hague|den haag",
+      "Schengen"
+    ],
+    [
+      "Pologne",
+      "Poland",
+      "polska|warsaw|warszawa|krakow|wroclaw|gdansk|poznan",
+      "Schengen"
+    ],
+    [
+      "Portugal",
+      "Portugal",
+      "lisbon|lisboa|porto|braga",
+      "Schengen"
+    ],
+    [
+      "Roumanie",
+      "Romania",
+      "bucharest|bucuresti|cluj|timisoara",
+      "Schengen"
+    ],
+    [
+      "Slovaquie",
+      "Slovakia",
+      "bratislava|kosice",
+      "Schengen"
+    ],
+    [
+      "Slovénie",
+      "Slovenia",
+      "ljubljana",
+      "Schengen"
+    ],
+    [
+      "Suède",
+      "Sweden",
+      "sverige|stockholm|gothenburg|goteborg|malmo",
+      "Schengen"
+    ],
+    [
+      "Suisse",
+      "Switzerland",
+      "schweiz|zurich|geneva|geneve|lausanne|basel|bern",
+      "Schengen"
+    ],
+    [
+      "Tchéquie",
+      "Czechia",
+      "czech republic|prague|praha|brno",
+      "Schengen"
+    ]
+  ],
+  "boards": [
+    {
+      "company": "Moniepoint",
+      "provider": "greenhouse",
+      "slug": "moniepoint"
+    },
+    {
+      "company": "Canonical",
+      "provider": "greenhouse",
+      "slug": "canonical"
+    },
+    {
+      "company": "GiveDirectly",
+      "provider": "greenhouse",
+      "slug": "givedirectly"
+    },
+    {
+      "company": "Stripe",
+      "provider": "greenhouse",
+      "slug": "stripe"
+    },
+    {
+      "company": "Databricks",
+      "provider": "greenhouse",
+      "slug": "databricks"
+    },
+    {
+      "company": "Cloudflare",
+      "provider": "greenhouse",
+      "slug": "cloudflare"
+    },
+    {
+      "company": "Elastic",
+      "provider": "greenhouse",
+      "slug": "elastic"
+    },
+    {
+      "company": "MongoDB",
+      "provider": "greenhouse",
+      "slug": "mongodb"
+    },
+    {
+      "company": "Datadog",
+      "provider": "greenhouse",
+      "slug": "datadog"
+    },
+    {
+      "company": "Snowflake",
+      "provider": "greenhouse",
+      "slug": "snowflake"
+    },
+    {
+      "company": "GitLab",
+      "provider": "greenhouse",
+      "slug": "gitlab"
+    },
+    {
+      "company": "Twilio",
+      "provider": "greenhouse",
+      "slug": "twilio"
+    },
+    {
+      "company": "Deliveroo",
+      "provider": "greenhouse",
+      "slug": "deliveroo"
+    },
+    {
+      "company": "Bolt",
+      "provider": "greenhouse",
+      "slug": "bolt"
+    },
+    {
+      "company": "Wolt",
+      "provider": "greenhouse",
+      "slug": "wolt"
+    },
+    {
+      "company": "Glovo",
+      "provider": "greenhouse",
+      "slug": "glovo"
+    },
+    {
+      "company": "N26",
+      "provider": "greenhouse",
+      "slug": "n26"
+    },
+    {
+      "company": "SumUp",
+      "provider": "greenhouse",
+      "slug": "sumup"
+    },
+    {
+      "company": "HelloFresh",
+      "provider": "greenhouse",
+      "slug": "hellofresh"
+    },
+    {
+      "company": "GetYourGuide",
+      "provider": "greenhouse",
+      "slug": "getyourguide"
+    },
+    {
+      "company": "Trade Republic",
+      "provider": "greenhouse",
+      "slug": "traderepublic"
+    },
+    {
+      "company": "Contentsquare",
+      "provider": "greenhouse",
+      "slug": "contentsquare"
+    },
+    {
+      "company": "Mirakl",
+      "provider": "greenhouse",
+      "slug": "mirakl"
+    },
+    {
+      "company": "Dataiku",
+      "provider": "greenhouse",
+      "slug": "dataiku"
+    },
+    {
+      "company": "Wise",
+      "provider": "greenhouse",
+      "slug": "wise"
+    },
+    {
+      "company": "Adyen",
+      "provider": "greenhouse",
+      "slug": "adyen"
+    },
+    {
+      "company": "Spotify",
+      "provider": "greenhouse",
+      "slug": "spotify"
+    },
+    {
+      "company": "Airbnb",
+      "provider": "greenhouse",
+      "slug": "airbnb"
+    },
+    {
+      "company": "Booking",
+      "provider": "greenhouse",
+      "slug": "bookingcom"
+    },
+    {
+      "company": "Deel",
+      "provider": "greenhouse",
+      "slug": "deel"
+    },
+    {
+      "company": "Remote",
+      "provider": "greenhouse",
+      "slug": "remote"
+    },
+    {
+      "company": "Andela",
+      "provider": "greenhouse",
+      "slug": "andela"
+    },
+    {
+      "company": "Flutterwave",
+      "provider": "greenhouse",
+      "slug": "flutterwave"
+    },
+    {
+      "company": "Paystack",
+      "provider": "greenhouse",
+      "slug": "paystack"
+    },
+    {
+      "company": "Chipper Cash",
+      "provider": "greenhouse",
+      "slug": "chippercash"
+    },
+    {
+      "company": "Zipline",
+      "provider": "greenhouse",
+      "slug": "zipline"
+    },
+    {
+      "company": "One Acre Fund",
+      "provider": "greenhouse",
+      "slug": "oneacrefund"
+    },
+    {
+      "company": "International Rescue Committee",
+      "provider": "greenhouse",
+      "slug": "internationalrescuecommittee"
+    },
+    {
+      "company": "Kiva",
+      "provider": "greenhouse",
+      "slug": "kiva"
+    },
+    {
+      "company": "Cohere",
+      "provider": "greenhouse",
+      "slug": "cohere"
+    },
+    {
+      "company": "Anthropic",
+      "provider": "greenhouse",
+      "slug": "anthropic"
+    },
+    {
+      "company": "OpenAI",
+      "provider": "greenhouse",
+      "slug": "openai"
+    },
+    {
+      "company": "DeepL",
+      "provider": "greenhouse",
+      "slug": "deepl"
+    },
+    {
+      "company": "Vinted",
+      "provider": "greenhouse",
+      "slug": "vinted"
+    },
+    {
+      "company": "Celonis",
+      "provider": "greenhouse",
+      "slug": "celonis"
+    },
+    {
+      "company": "Algolia",
+      "provider": "greenhouse",
+      "slug": "algolia"
+    },
+    {
+      "company": "G2",
+      "provider": "greenhouse",
+      "slug": "g2crowd"
+    },
+    {
+      "company": "Snyk",
+      "provider": "greenhouse",
+      "slug": "snyk"
+    },
+    {
+      "company": "Helsing",
+      "provider": "greenhouse",
+      "slug": "helsing"
+    },
+    {
+      "company": "Scale AI",
+      "provider": "greenhouse",
+      "slug": "scaleai"
+    },
+    {
+      "company": "HubSpot",
+      "provider": "greenhouse",
+      "slug": "hubspot"
+    },
+    {
+      "company": "Yassir",
+      "provider": "lever",
+      "slug": "Yassir"
+    },
+    {
+      "company": "Hugging Face",
+      "provider": "lever",
+      "slug": "huggingface"
+    },
+    {
+      "company": "Mistral AI",
+      "provider": "lever",
+      "slug": "mistral"
+    },
+    {
+      "company": "Palantir",
+      "provider": "lever",
+      "slug": "palantir"
+    },
+    {
+      "company": "Back Market",
+      "provider": "lever",
+      "slug": "backmarket"
+    },
+    {
+      "company": "Doctolib",
+      "provider": "lever",
+      "slug": "doctolib"
+    },
+    {
+      "company": "Alan",
+      "provider": "lever",
+      "slug": "alan"
+    },
+    {
+      "company": "Qonto",
+      "provider": "lever",
+      "slug": "qonto"
+    },
+    {
+      "company": "BlaBlaCar",
+      "provider": "lever",
+      "slug": "blablacar"
+    },
+    {
+      "company": "Ledger",
+      "provider": "lever",
+      "slug": "ledger"
+    },
+    {
+      "company": "Veepee",
+      "provider": "lever",
+      "slug": "veepee"
+    },
+    {
+      "company": "Criteo",
+      "provider": "lever",
+      "slug": "criteo"
+    },
+    {
+      "company": "Swile",
+      "provider": "lever",
+      "slug": "swile"
+    },
+    {
+      "company": "Pigment",
+      "provider": "lever",
+      "slug": "pigment"
+    },
+    {
+      "company": "Sorare",
+      "provider": "lever",
+      "slug": "sorare"
+    },
+    {
+      "company": "Lydia",
+      "provider": "lever",
+      "slug": "lydia"
+    },
+    {
+      "company": "Wave",
+      "provider": "lever",
+      "slug": "wave"
+    },
+    {
+      "company": "Taptap Send",
+      "provider": "lever",
+      "slug": "taptapsend"
+    },
+    {
+      "company": "Ona",
+      "provider": "lever",
+      "slug": "ona"
+    },
+    {
+      "company": "Jumia",
+      "provider": "lever",
+      "slug": "jumia"
+    },
+    {
+      "company": "M-KOPA (Lever)",
+      "provider": "lever",
+      "slug": "m-kopa"
+    },
+    {
+      "company": "M-KOPA",
+      "provider": "ashby",
+      "slug": "m-kopa"
+    },
+    {
+      "company": "Notion",
+      "provider": "ashby",
+      "slug": "notion"
+    },
+    {
+      "company": "ElevenLabs",
+      "provider": "ashby",
+      "slug": "elevenlabs"
+    },
+    {
+      "company": "Perplexity",
+      "provider": "ashby",
+      "slug": "perplexity"
+    },
+    {
+      "company": "Linear",
+      "provider": "ashby",
+      "slug": "linear"
+    },
+    {
+      "company": "n8n",
+      "provider": "ashby",
+      "slug": "n8n"
+    },
+    {
+      "company": "Fivetran",
+      "provider": "ashby",
+      "slug": "fivetran"
+    },
+    {
+      "company": "Synthesia",
+      "provider": "ashby",
+      "slug": "synthesia"
+    },
+    {
+      "company": "Mistral AI (Ashby)",
+      "provider": "ashby",
+      "slug": "mistral"
+    },
+    {
+      "company": "Bosch",
+      "provider": "smartrecruiters",
+      "slug": "BoschGroup"
+    },
+    {
+      "company": "Accor",
+      "provider": "smartrecruiters",
+      "slug": "AccorHotel"
+    },
+    {
+      "company": "Sopra Steria",
+      "provider": "smartrecruiters",
+      "slug": "SopraSteria"
+    },
+    {
+      "company": "Devoteam",
+      "provider": "smartrecruiters",
+      "slug": "Devoteam"
+    },
+    {
+      "company": "Talan",
+      "provider": "smartrecruiters",
+      "slug": "Talan"
+    },
+    {
+      "company": "Sia",
+      "provider": "smartrecruiters",
+      "slug": "SiaPartners"
+    },
+    {
+      "company": "Inetum",
+      "provider": "smartrecruiters",
+      "slug": "Inetum"
+    },
+    {
+      "company": "Ubisoft",
+      "provider": "smartrecruiters",
+      "slug": "Ubisoft"
+    },
+    {
+      "company": "Deloitte",
+      "provider": "smartrecruiters",
+      "slug": "Deloitte"
+    },
+    {
+      "company": "Visa",
+      "provider": "smartrecruiters",
+      "slug": "Visa"
+    },
+    {
+      "company": "Mastercard",
+      "provider": "smartrecruiters",
+      "slug": "Mastercard"
+    },
+    {
+      "company": "NielsenIQ",
+      "provider": "smartrecruiters",
+      "slug": "NielsenIQ"
+    },
+    {
+      "company": "Wavestone",
+      "provider": "smartrecruiters",
+      "slug": "Wavestone"
+    },
+    {
+      "company": "Eurofins",
+      "provider": "smartrecruiters",
+      "slug": "Eurofins"
+    },
+    {
+      "company": "Publicis Groupe",
+      "provider": "smartrecruiters",
+      "slug": "PublicisGroupe"
+    },
+    {
+      "company": "Veolia",
+      "provider": "smartrecruiters",
+      "slug": "VeoliaEnvironnementSA"
+    },
+    {
+      "company": "Avery Dennison",
+      "provider": "smartrecruiters",
+      "slug": "AveryDennison"
+    },
+    {
+      "company": "SGS",
+      "provider": "smartrecruiters",
+      "slug": "SGS"
+    },
+    {
+      "company": "AFRY",
+      "provider": "smartrecruiters",
+      "slug": "AFRY"
+    },
+    {
+      "company": "IKEA",
+      "provider": "smartrecruiters",
+      "slug": "InterIKEAGroup"
+    },
+    {
+      "company": "Dailymotion",
+      "provider": "smartrecruiters",
+      "slug": "Dailymotion"
+    },
+    {
+      "company": "Believe",
+      "provider": "smartrecruiters",
+      "slug": "Believe"
+    },
+    {
+      "company": "Arbeitnow",
+      "provider": "arbeitnow",
+      "slug": "europe"
+    }
+  ],
+  "watch": [
+    [
+      "Orange",
+      "Cameroun",
+      "https://orange.jobs/",
+      "Data et télécommunications",
+      "Employeur"
+    ],
+    [
+      "MTN",
+      "Afrique",
+      "https://www.mtn.com/careers/",
+      "Graduate Programs",
+      "Employeur"
+    ],
+    [
+      "BAD",
+      "Afrique",
+      "https://www.afdb.org/en/about-us/careers/internship-programme",
+      "Stages",
+      "Employeur"
+    ],
+    [
+      "Union africaine",
+      "Afrique",
+      "https://jobs.au.int/",
+      "Stages et emplois",
+      "Employeur"
+    ],
+    [
+      "AIMS",
+      "Afrique",
+      "https://nexteinstein.org/",
+      "Recherche et IA",
+      "Employeur"
+    ],
+    [
+      "Google",
+      "Afrique",
+      "https://www.google.com/about/careers/applications/",
+      "IA et ingénierie",
+      "Employeur"
+    ],
+    [
+      "IBM",
+      "Afrique",
+      "https://www.ibm.com/careers",
+      "Recherche et Data",
+      "Employeur"
+    ],
+    [
+      "Microsoft",
+      "Afrique",
+      "https://careers.microsoft.com/",
+      "IA et Cloud",
+      "Employeur"
+    ],
+    [
+      "Afreximbank",
+      "Afrique",
+      "https://www.afreximbank.com/",
+      "Banque et digital",
+      "Employeur"
+    ],
+    [
+      "Emploi.cm",
+      "Cameroun",
+      "https://www.emploi.cm/",
+      "Offres locales",
+      "Employeur"
+    ],
+    [
+      "African Languages Lab",
+      "Télétravail",
+      "https://www.africanlanguageslab.com/opportunities",
+      "IA et langues africaines",
+      "Employeur"
+    ],
+    [
+      "LinkedIn",
+      "Afrique",
+      "https://www.linkedin.com/jobs/search/?keywords=Data%20Science%20Intern&location=Africa",
+      "Recherche d'offres",
+      "Employeur"
+    ],
+    [
+      "Opportunities for Africans",
+      "Afrique",
+      "https://www.opportunitiesforafricans.com/",
+      "Programmes panafricains",
+      "Employeur"
+    ],
+    [
+      "IndabaX Cameroon",
+      "Cameroun",
+      "https://www.indabaxcameroon.org/opportunities/",
+      "Recherche IA",
+      "Employeur"
+    ],
+    [
+      "Indeed",
+      "Afrique et Europe",
+      "https://www.indeed.com/",
+      "Recherche d’offres",
+      "Agrégateur"
+    ],
+    [
+      "EURES",
+      "Schengen",
+      "https://eures.europa.eu/index_fr",
+      "Portail européen officiel",
+      "Public"
+    ],
+    [
+      "France Travail",
+      "France",
+      "https://candidat.francetravail.fr/offres/",
+      "Offres publiques",
+      "Public"
+    ],
+    [
+      "Choisir le service public",
+      "France",
+      "https://choisirleservicepublic.gouv.fr/",
+      "Emplois publics",
+      "Public"
+    ],
+    [
+      "EURAXESS",
+      "Europe",
+      "https://euraxess.ec.europa.eu/jobs/search",
+      "Recherche scientifique",
+      "Public"
+    ],
+    [
+      "OMS",
+      "International",
+      "https://www.who.int/careers/apply-for-a-position",
+      "Santé et données",
+      "ONU"
+    ],
+    [
+      "ONU",
+      "International",
+      "https://careers.un.org/",
+      "Stages et carrières",
+      "ONU"
+    ],
+    [
+      "UNICEF",
+      "International",
+      "https://jobs.unicef.org/",
+      "Données et innovation",
+      "ONU"
+    ],
+    [
+      "PNUD",
+      "International",
+      "https://jobs.undp.org/",
+      "Développement",
+      "ONU"
+    ],
+    [
+      "UNOPS",
+      "International",
+      "https://jobs.unops.org/",
+      "Infrastructure et données",
+      "ONU"
+    ],
+    [
+      "PAM / WFP",
+      "International",
+      "https://www.wfp.org/careers",
+      "Analyse et logistique",
+      "ONU"
+    ],
+    [
+      "FAO",
+      "International",
+      "https://www.fao.org/employment/home/en/",
+      "Data agriculture",
+      "ONU"
+    ],
+    [
+      "UNESCO",
+      "International",
+      "https://careers.unesco.org/",
+      "Recherche et numérique",
+      "ONU"
+    ],
+    [
+      "OIT",
+      "International",
+      "https://jobs.ilo.org/",
+      "Statistiques et emploi",
+      "ONU"
+    ],
+    [
+      "Banque mondiale",
+      "International",
+      "https://www.worldbank.org/en/about/careers",
+      "Data et développement",
+      "Banque"
+    ],
+    [
+      "IFC",
+      "International",
+      "https://www.ifc.org/en/about/careers",
+      "Investissement et data",
+      "Banque"
+    ],
+    [
+      "FMI",
+      "International",
+      "https://www.imf.org/en/About/Recruitment",
+      "Économie et statistiques",
+      "Banque"
+    ],
+    [
+      "BEAC",
+      "Afrique centrale",
+      "https://www.beac.int/",
+      "Banque centrale",
+      "Banque"
+    ],
+    [
+      "BCEAO",
+      "Afrique de l’Ouest",
+      "https://www.bceao.int/",
+      "Banque centrale",
+      "Banque"
+    ],
+    [
+      "Ecobank",
+      "Afrique",
+      "https://ecobank.com/",
+      "Banque et transformation digitale",
+      "Banque"
+    ],
+    [
+      "Standard Bank",
+      "Afrique",
+      "https://www.standardbank.com/sbg/standard-bank-group/careers",
+      "Data et finance",
+      "Banque"
+    ],
+    [
+      "UBA",
+      "Afrique",
+      "https://www.ubagroup.com/",
+      "Banque et numérique",
+      "Banque"
+    ],
+    [
+      "Societe Generale",
+      "Afrique et Europe",
+      "https://careers.societegenerale.com/",
+      "Data et risque",
+      "Banque"
+    ],
+    [
+      "BNP Paribas",
+      "Europe",
+      "https://group.bnpparibas/en/careers",
+      "Data et risque",
+      "Banque"
+    ],
+    [
+      "Crédit Agricole",
+      "Europe",
+      "https://groupecreditagricole.jobs/",
+      "Data et finance",
+      "Banque"
+    ],
+    [
+      "ReliefWeb",
+      "International",
+      "https://reliefweb.int/jobs",
+      "ONG et humanitaire",
+      "ONG"
+    ],
+    [
+      "Impactpool",
+      "International",
+      "https://www.impactpool.org/",
+      "Carrières internationales",
+      "ONG"
+    ],
+    [
+      "MSF",
+      "International",
+      "https://www.msf.org/work-msf",
+      "Humanitaire",
+      "ONG"
+    ],
+    [
+      "ICRC / CICR",
+      "International",
+      "https://careers.icrc.org/",
+      "Humanitaire",
+      "ONG"
+    ],
+    [
+      "Save the Children",
+      "International",
+      "https://www.savethechildren.net/careers",
+      "Humanitaire",
+      "ONG"
+    ],
+    [
+      "GIZ",
+      "International",
+      "https://www.giz.de/en/jobs.html",
+      "Coopération",
+      "Public"
+    ],
+    [
+      "Expertise France",
+      "Afrique et Europe",
+      "https://www.expertisefrance.fr/",
+      "Coopération",
+      "Public"
+    ],
+    [
+      "AFD",
+      "Afrique et Europe",
+      "https://www.afd.fr/",
+      "Développement",
+      "Public"
+    ],
+    [
+      "CERN",
+      "Suisse et France",
+      "https://careers.cern/",
+      "Recherche et calcul",
+      "Public"
+    ],
+    [
+      "ESA",
+      "Europe",
+      "https://jobs.esa.int/",
+      "Données spatiales",
+      "Public"
+    ],
+    [
+      "Apec",
+      "France",
+      "https://www.apec.fr/",
+      "Jeunes diplômés",
+      "Agrégateur"
+    ],
+    [
+      "Welcome to the Jungle",
+      "Europe",
+      "https://www.welcometothejungle.com/fr/jobs",
+      "Tech et stages",
+      "Agrégateur"
+    ],
+    [
+      "Jobberman",
+      "Nigeria et Ghana",
+      "https://www.jobberman.com/",
+      "Offres locales",
+      "Agrégateur"
+    ],
+    [
+      "BrighterMonday",
+      "Afrique de l’Est",
+      "https://www.brightermonday.co.ke/",
+      "Offres locales",
+      "Agrégateur"
+    ],
+    [
+      "Careers in Africa",
+      "Afrique",
+      "https://www.careersinafrica.com/",
+      "Recrutement panafricain",
+      "Agrégateur"
+    ],
+    [
+      "Emploi.ma",
+      "Maroc",
+      "https://www.emploi.ma/",
+      "Offres locales",
+      "Agrégateur"
+    ],
+    [
+      "Emploi.ci",
+      "Côte d’Ivoire",
+      "https://www.emploi.ci/",
+      "Offres locales",
+      "Agrégateur"
+    ],
+    [
+      "Emploi Dakar",
+      "Sénégal",
+      "https://www.emploidakar.com/",
+      "Offres locales",
+      "Agrégateur"
+    ],
+    [
+      "Keejob",
+      "Tunisie",
+      "https://www.keejob.com/",
+      "Offres locales",
+      "Agrégateur"
+    ],
+    [
+      "Wuzzuf",
+      "Égypte",
+      "https://wuzzuf.net/",
+      "Offres locales",
+      "Agrégateur"
+    ],
+    [
+      "MyJobMag",
+      "Afrique",
+      "https://www.myjobmag.com/",
+      "Offres locales",
+      "Agrégateur"
+    ],
+    [
+      "PNet",
+      "Afrique du Sud",
+      "https://www.pnet.co.za/",
+      "Offres locales",
+      "Agrégateur"
+    ],
+    [
+      "Job in Rwanda",
+      "Rwanda",
+      "https://www.jobinrwanda.com/",
+      "Offres locales",
+      "Agrégateur"
+    ],
+    [
+      "Adzuna",
+      "Afrique et Europe",
+      "https://www.adzuna.com/",
+      "API sur autorisation",
+      "Agrégateur"
+    ],
+    [
+      "Arbeitnow",
+      "Europe",
+      "https://www.arbeitnow.com/",
+      "Flux public",
+      "Agrégateur"
+    ],
+    [
+      "Maviance",
+      "Cameroun",
+      "https://www.maviance.com/",
+      "FinTech",
+      "Employeur"
+    ],
+    [
+      "Afriland First Bank",
+      "Cameroun",
+      "https://www.afrilandfirstbank.com/",
+      "Banque",
+      "Banque"
+    ],
+    [
+      "Cameroon Telecommunications",
+      "Cameroun",
+      "https://www.camtel.cm/",
+      "Télécommunications",
+      "Public"
+    ],
+    [
+      "Eneo",
+      "Cameroun",
+      "https://eneocameroon.cm/",
+      "Données énergie",
+      "Employeur"
+    ],
+    [
+      "Orange Digital Center",
+      "Afrique",
+      "https://www.orangedigitalcenters.com/",
+      "Formation et carrière",
+      "Employeur"
+    ]
+  ],
+  "optional": [
+    {
+      "company": "Adzuna",
+      "provider": "adzuna",
+      "slug": "licensed",
+      "keys": [
+        "ADZUNA_APP_ID",
+        "ADZUNA_APP_KEY"
+      ]
+    },
+    {
+      "company": "ReliefWeb",
+      "provider": "reliefweb",
+      "slug": "licensed",
+      "keys": [
+        "RELIEFWEB_APPNAME"
+      ]
+    }
+  ]
+}
