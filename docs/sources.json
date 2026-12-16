@@ -21,13 +21,13 @@
     [
       "Bénin",
       "Benin",
-      "cotonou",
+      "cotonou|porto.novo|abomey.calavi|parakou",
       "Afrique"
     ],
     [
       "Botswana",
       "Botswana",
-      "gaborone",
+      "gaborone|francistown",
       "Afrique"
     ],
     [
@@ -51,7 +51,7 @@
     [
       "Cameroun",
       "Cameroon",
-      "douala|yaounde|buea",
+      "douala|yaounde|buea|bafoussam|garoua|bamenda|kribi|limbe",
       "Afrique"
     ],
     [
@@ -63,7 +63,7 @@
     [
       "Congo",
       "Republic of the Congo",
-      "brazzaville|pointe.noire|congo republic",
+      "brazzaville|pointe.noire|congo republic|congo.brazzaville|republique du congo",
       "Afrique"
     ],
     [
@@ -117,7 +117,7 @@
     [
       "Ghana",
       "Ghana",
-      "accra|kumasi",
+      "accra|kumasi|takoradi|tema",
       "Afrique"
     ],
     [
@@ -219,7 +219,7 @@
     [
       "Nigeria",
       "Nigeria",
-      "lagos|abuja",
+      "lagos|abuja|port harcourt|ibadan",
       "Afrique"
     ],
     [
@@ -231,7 +231,7 @@
     [
       "RDC",
       "Democratic Republic of the Congo",
-      "kinshasa|lubumbashi|drc|congo.kinshasa",
+      "kinshasa|lubumbashi|drc|congo.kinshasa|rd congo|congo.kinshasa|dr congo|goma|bukavu|matadi|republique democratique du congo",
       "Afrique"
     ],
     [
@@ -1019,6 +1019,61 @@
       "company": "Arbeitnow",
       "provider": "arbeitnow",
       "slug": "europe"
+    },
+    {
+      "company": "Standard Bank Group",
+      "provider": "smartrecruiters",
+      "slug": "StandardBankGroup"
+    },
+    {
+      "company": "Deloitte Afrique",
+      "provider": "smartrecruiters",
+      "slug": "Deloitte6"
+    },
+    {
+      "company": "AmaliTech",
+      "provider": "smartrecruiters",
+      "slug": "AmaliTech"
+    },
+    {
+      "company": "SALIX Data Africa",
+      "provider": "smartrecruiters",
+      "slug": "SALIXDataAfricaLimited"
+    },
+    {
+      "company": "Procept Associates Africa",
+      "provider": "smartrecruiters",
+      "slug": "proceptassociatesprofessionalserviceslimited"
+    },
+    {
+      "company": "Omnibiz Africa",
+      "provider": "smartrecruiters",
+      "slug": "OmnibizAfrica"
+    },
+    {
+      "company": "Sand Tech",
+      "provider": "greenhouse",
+      "slug": "sandtechholdingslimited"
+    },
+    {
+      "company": "Jumia",
+      "provider": "greenhouse",
+      "slug": "jumia"
+    },
+    {
+      "company": "PawaPay",
+      "provider": "greenhouse",
+      "slug": "pawapay"
+    },
+    {
+      "company": "ALX Africa",
+      "provider": "greenhouse",
+      "slug": "alxafrica"
+    },
+    {
+      "company": "Karya",
+      "provider": "greenhouse",
+      "slug": "karya"
     }
   ],
   "watch": [
@@ -1504,6 +1559,90 @@
       "https://www.orangedigitalcenters.com/",
       "Formation et carrière",
       "Employeur"
+    ],
+    [
+      "CAPPR – Trouve Ton Emploi",
+      "Afrique francophone",
+      "https://skills.capprafrica.org/fr/offres",
+      "Offres locales et données du marché",
+      "Agrégateur"
+    ],
+    [
+      "Afriquetaf",
+      "Afrique francophone",
+      "https://afriquetaf.com/",
+      "Offres locales",
+      "Agrégateur"
+    ],
+    [
+      "EdoMatch",
+      "Afrique francophone et anglophone",
+      "https://www.edomatch.com/fr/emplois",
+      "Offres locales",
+      "Agrégateur"
+    ],
+    [
+      "Afrique Travail",
+      "Afrique francophone",
+      "https://afriquetravail.com/",
+      "Offres locales",
+      "Agrégateur"
+    ],
+    [
+      "TonJob",
+      "RDC et Afrique francophone",
+      "https://www.tonjob.cd/",
+      "Offres locales",
+      "Agrégateur"
+    ],
+    [
+      "Emploi.cg",
+      "Congo",
+      "https://www.emploi.cg/",
+      "Recrutement local",
+      "Agrégateur"
+    ],
+    [
+      "Emploi.tg",
+      "Togo",
+      "https://www.emploi.tg/recherche-jobs-togo/?f%5B0%5D=im_field_offre_metiers%3A31",
+      "Informatique et numérique",
+      "Agrégateur"
+    ],
+    [
+      "Jobs Botswana",
+      "Botswana",
+      "https://jobsbotswana.info/",
+      "Offres locales",
+      "Agrégateur"
+    ],
+    [
+      "Emploi.cm – informatique",
+      "Cameroun",
+      "https://www.emploi.cm/recherche-jobs-cameroun/bi",
+      "Data et BI",
+      "Agrégateur"
+    ],
+    [
+      "ONU – flux des offres",
+      "Afrique et international",
+      "https://careers.un.org/jobfeed?isPage=true",
+      "Offres ONU",
+      "Agrégateur"
+    ],
+    [
+      "ITM Africa",
+      "Afrique",
+      "https://www.recrutement.itmafrica.com/en",
+      "Recrutement panafricain",
+      "Agrégateur"
+    ],
+    [
+      "FreshTalent",
+      "Afrique",
+      "https://jobs.freshtalent.africa/jobs",
+      "Offres africaines",
+      "Agrégateur"
     ]
   ],
   "optional": [
