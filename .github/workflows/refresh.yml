@@ -23,6 +23,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -m pip install langdetect==1.0.9
+      - run: python -m py_compile scripts/update.py
       - run: python scripts/update.py
         env:
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
