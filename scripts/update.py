@@ -1,5 +1,7 @@
 import concurrent.futures, datetime, html, json, os, pathlib, re, urllib.parse, urllib.request, unicodedata
 from html.parser import HTMLParser
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from langdetect import detect, DetectorFactory, LangDetectException
 DetectorFactory.seed=0
 ROOT=pathlib.Path(__file__).resolve().parents[1]
@@ -140,6 +142,27 @@ def fetch(b):
                     desc=" ".join(str(v.get("text") or "") for v in sections.values() if isinstance(v,dict))
                     add(slug,c,i.get("name"),loc,detail.get("applyUrl") or f"https://jobs.smartrecruiters.com/{s}/{slug}",description=desc,earlyhint=" ".join(str((i.get(k) or {}).get("label") or "") for k in ("experienceLevel","typeOfEmployment")),published=i.get("releasedDate"),force_country=fallback)
                 if len(items)<100:break
+    elif p=="agl_rss":
+        # Official employer-published RSS feed, no private API or access bypass.
+        req=urllib.request.Request("https://acareerbyagl.talent-soft.com/handlers/offerRss.ashx?LCID=1036",headers={"User-Agent":"AfricaDataCareers/2.0 public RSS reader","Accept":"application/rss+xml, application/xml, text/xml"})
+        with urllib.request.urlopen(req,timeout=25) as response:
+            xml=ET.fromstring(response.read())
+        for i in xml.findall(".//item"):
+            title=clean(i.findtext("title"));url=i.findtext("link") or ""
+            desc=clean(i.findtext("description"))
+            if not title or not re.search(TECH,norm(title)):continue
+            loc=" / ".join(clean(x.text) for x in i if x.tag.split("}")[-1].lower() in ("location","country","city","category","localisation") and x.text)
+            if not geo(loc)[0]:
+                # Prefer explicit location fields or title, not company-wide regional mentions.
+                loc=title if geo(title)[0] else ""
+            if not loc:
+                m=re.search(r"(?:localisation(?: du poste)?|lieu de travail|pays|location)\s*[:–-]\s*([^;|]{2,75})",desc,re.I)
+                if m:loc=m.group(1)
+            if not geo(loc)[0]:continue
+            date=""
+            try:date=parsedate_to_datetime(i.findtext("pubDate")).date().isoformat()
+            except (TypeError,ValueError):pass
+            add(i.findtext("guid") or url,c,title,loc,url,desc,published=date)
     elif p=="arbeitnow":
         for page in range(1,5):
             raw=get("https://www.arbeitnow.com/api/job-board-api?page="+str(page))
@@ -166,6 +189,7 @@ def fetch(b):
 def main():
     old=D.get("jobs",[]); rows=[j for j in old if j.get("status")!="Collectée automatiquement"];report=[]
     boards=C["boards"][:]
+    boards.append(dict(company="AGL Africa Global Logistics",provider="agl_rss",slug="official-rss"))
     for b in C.get("optional",[]):
         if all(os.environ.get(k) for k in b["keys"]):boards.append(b)
         else:report.append(dict(company=b["company"],ok=None,count=0,state="Accès API requis"))
