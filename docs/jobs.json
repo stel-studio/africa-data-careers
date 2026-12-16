@@ -37,6 +37,24 @@
       "verified": "2026-12-16"
     },
     {
+      "id": "au-intern",
+      "company": "Union africaine",
+      "title": "Internship Programme — candidatures IT / Data",
+      "country": "Éthiopie",
+      "location": "Éthiopie",
+      "type": "Stage",
+      "field": "Programme généraliste",
+      "url": "https://jobs.au.int/job/Internship-Program/1506-fr_FR",
+      "source": "https://au.int/en/internships",
+      "eligibility": "Ressortissants États membres ; affectation Data non garantie.",
+      "pay": "Non rémunéré",
+      "description": "Programme généraliste.",
+      "deadline": "2026-12-31",
+      "access": "international",
+      "status": "Repérée",
+      "verified": "2026-12-16"
+    },
+    {
       "id": "capgemini-pfe",
       "company": "Capgemini Engineering",
       "title": "Data & AI Stagiaire PFE",
@@ -49,6 +67,24 @@
       "eligibility": "Bac+5 ; permis à vérifier.",
       "pay": "Non précisée",
       "description": "Solutions analytiques et IA.",
+      "deadline": "",
+      "access": "check",
+      "status": "Repérée",
+      "verified": "2026-12-16"
+    },
+    {
+      "id": "climate-fellow",
+      "company": "Climate Risk Lab",
+      "title": "Data Science and Machine Learning Fellowship",
+      "country": "Afrique du Sud",
+      "location": "Afrique du Sud",
+      "type": "Recherche",
+      "field": "Data Science",
+      "url": "https://nithecs.ac.za/engagement/opportunities/external-opportunties/data-science-and-machine-learning-fellowship-climate-risk-lab-cape-town",
+      "source": "https://nithecs.ac.za/engagement/opportunities/external-opportunties/data-science-and-machine-learning-fellowship-climate-risk-lab-cape-town",
+      "eligibility": "Diplôme et permis à vérifier.",
+      "pay": "À vérifier",
+      "description": "Modélisation du risque climatique.",
       "deadline": "",
       "access": "check",
       "status": "Repérée",
@@ -91,24 +127,6 @@
       "verified": "2026-12-16"
     },
     {
-      "id": "au-intern",
-      "company": "Union africaine",
-      "title": "Internship Programme — candidatures IT / Data",
-      "country": "Éthiopie",
-      "location": "Éthiopie",
-      "type": "Stage",
-      "field": "Programme généraliste",
-      "url": "https://jobs.au.int/job/Internship-Program/1506-fr_FR",
-      "source": "https://au.int/en/internships",
-      "eligibility": "Ressortissants États membres ; affectation Data non garantie.",
-      "pay": "Non rémunéré",
-      "description": "Programme généraliste.",
-      "deadline": "2026-12-31",
-      "access": "international",
-      "status": "Repérée",
-      "verified": "2026-12-16"
-    },
-    {
       "id": "mtn-uganda",
       "company": "MTN Uganda",
       "title": "Graduate Trainee — Global Graduate Development Programme",
@@ -121,24 +139,6 @@
       "eligibility": "Calendrier de diplôme strict et permis local à vérifier.",
       "pay": "Non précisée",
       "description": "Programme de développement des diplômés.",
-      "deadline": "",
-      "access": "check",
-      "status": "Repérée",
-      "verified": "2026-12-16"
-    },
-    {
-      "id": "climate-fellow",
-      "company": "Climate Risk Lab",
-      "title": "Data Science and Machine Learning Fellowship",
-      "country": "Afrique du Sud",
-      "location": "Afrique du Sud",
-      "type": "Recherche",
-      "field": "Data Science",
-      "url": "https://nithecs.ac.za/engagement/opportunities/external-opportunties/data-science-and-machine-learning-fellowship-climate-risk-lab-cape-town",
-      "source": "https://nithecs.ac.za/engagement/opportunities/external-opportunties/data-science-and-machine-learning-fellowship-climate-risk-lab-cape-town",
-      "eligibility": "Diplôme et permis à vérifier.",
-      "pay": "À vérifier",
-      "description": "Modélisation du risque climatique.",
       "deadline": "",
       "access": "check",
       "status": "Repérée",
@@ -258,7 +258,33 @@
       "slug": "m-kopa"
     }
   ],
-  "report": [],
-  "lastRun": null,
+  "report": [
+    {
+      "company": "Canonical",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "company": "GiveDirectly",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "company": "M-KOPA",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "company": "Moniepoint",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "company": "Yassir",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "lastRun": "2026-12-16",
   "seedDate": "2026-12-16"
 }
