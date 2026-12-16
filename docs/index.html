@@ -357,7 +357,7 @@ $('account-link').onclick=async()=>{
  const input=$('account-email');if(!input.value.trim()||!input.checkValidity()){input.reportValidity();return}
  $('account-link').disabled=true;$('account-status').textContent='Envoi du lien de connexion…';
  try{
-  const {error}=await accountClient.auth.signInWithOtp({email:input.value.trim(),options:{emailRedirectTo:location.origin+'/africa-data-careers/'}});
+  const {error}=await accountClient.auth.signInWithOtp({email:input.value.trim(),options:{emailRedirectTo:location.origin+(location.hostname==='stel-studio.github.io'?'/africa-data-careers/':'/')}});
   if(!error){$('account-status').textContent='Lien envoyé. Consulte ta boîte mail et tes spams, puis ouvre le lien de connexion.';startLoginCooldown()}
   else if(error.status===429||error.code==='over_email_send_rate_limit'){$('account-status').textContent='Trop de demandes rapprochées. Si tu as déjà demandé un lien, consulte ta boîte mail et tes spams. Sinon, réessaie après le délai indiqué.';startLoginCooldown()}
   else if(error.code==='email_address_not_authorized'){$('account-status').textContent='Cette adresse ne peut pas recevoir de lien avec le service e-mail actuel.'}
@@ -365,7 +365,7 @@ $('account-link').onclick=async()=>{
  }catch(e){$('account-status').textContent='Connexion indisponible. Vérifie ta connexion internet.'}
  finally{if(Date.now()>=loginCooldownUntil)$('account-link').disabled=false}
 };
-$('account-google').onclick=async()=>{if(!accountReady)return;const {error}=await accountClient.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+'/africa-data-careers/'}});if(error)$('account-status').textContent='Connexion Google indisponible'};
+$('account-google').onclick=async()=>{if(!accountReady)return;const {error}=await accountClient.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+(location.hostname==='stel-studio.github.io'?'/africa-data-careers/':'/')}});if(error)$('account-status').textContent='Connexion Google indisponible'};
 async function initAccount(){
  const c=window.ADC_ACCOUNT_CONFIG||{};
  if(!/^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/i.test(c.url||'')||!/^sb_publishable_[A-Za-z0-9_-]+$/.test(c.publishableKey||'')){$('account-status').textContent='Configuration du compte introuvable. Actualise la page. Le mode invité reste disponible.';return}
