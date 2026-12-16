@@ -1,0 +1,264 @@
+{
+  "jobs": [
+    {
+      "id": "all-engineer",
+      "company": "African Languages Lab",
+      "title": "AI Engineer Intern",
+      "country": "Télétravail",
+      "location": "Télétravail",
+      "type": "Stage",
+      "field": "IA / ML",
+      "url": "https://www.swarmintelligencehub.ai/opportunities/69",
+      "source": "https://www.africanlanguageslab.com/opportunities/internship-program",
+      "eligibility": "Ouverture mondiale annoncée ; vérifier les modalités.",
+      "pay": "Non précisée",
+      "description": "Développement IA pour les langues africaines.",
+      "deadline": "",
+      "access": "international",
+      "status": "Repérée",
+      "verified": "2026-12-16"
+    },
+    {
+      "id": "all-research",
+      "company": "African Languages Lab",
+      "title": "AI Research Intern",
+      "country": "Télétravail",
+      "location": "Télétravail",
+      "type": "Recherche",
+      "field": "IA / ML",
+      "url": "https://www.swarmintelligencehub.ai/opportunities/68",
+      "source": "https://www.africanlanguageslab.com/opportunities/internship-program",
+      "eligibility": "Ouverture mondiale annoncée ; vérifier les modalités.",
+      "pay": "Non précisée",
+      "description": "Recherche et évaluation de modèles.",
+      "deadline": "",
+      "access": "international",
+      "status": "Repérée",
+      "verified": "2026-12-16"
+    },
+    {
+      "id": "capgemini-pfe",
+      "company": "Capgemini Engineering",
+      "title": "Data & AI Stagiaire PFE",
+      "country": "Maroc",
+      "location": "Maroc",
+      "type": "Stage PFE",
+      "field": "IA / ML",
+      "url": "https://careers.capgemini.com/job/Casablanca-Data-%26-AI-Stagiaire-PFE/1376600533/",
+      "source": "https://careers.capgemini.com/job/Casablanca-Data-%26-AI-Stagiaire-PFE/1376600533/",
+      "eligibility": "Bac+5 ; permis à vérifier.",
+      "pay": "Non précisée",
+      "description": "Solutions analytiques et IA.",
+      "deadline": "",
+      "access": "check",
+      "status": "Repérée",
+      "verified": "2026-12-16"
+    },
+    {
+      "id": "deloitte-ai",
+      "company": "Deloitte",
+      "title": "Stage PFE — Stratégie d’adoption de l’IA dans les banques",
+      "country": "Tunisie",
+      "location": "Tunisie",
+      "type": "Stage PFE",
+      "field": "IA / ML",
+      "url": "https://fina.wd103.myworkdayjobs.com/fr-FR/DeloitteRecrute/job/Tunis-Deloitte-Conseil/Stage-PFE---Stratgie-d-adoption-de-l-IA-dans-les-banques_R-9812",
+      "source": "https://fina.wd103.myworkdayjobs.com/fr-FR/DeloitteRecrute/job/Tunis-Deloitte-Conseil/Stage-PFE---Stratgie-d-adoption-de-l-IA-dans-les-banques_R-9812",
+      "eligibility": "Fin d'études ; permis à vérifier.",
+      "pay": "Non précisée",
+      "description": "Cas d’usage IA dans la banque.",
+      "deadline": "",
+      "access": "check",
+      "status": "Repérée",
+      "verified": "2026-12-16"
+    },
+    {
+      "id": "deloitte-fiscal",
+      "company": "Deloitte",
+      "title": "Stage PFE — Automatisation et IA pour la conformité fiscale",
+      "country": "Tunisie",
+      "location": "Tunisie",
+      "type": "Stage PFE",
+      "field": "IA / ML",
+      "url": "https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Tunis-DATN/Stage-PFE---Automatisation-et-intelligence-artificielle-au-service-de-la-conformit-fiscale-des-entreprises_R-9733",
+      "source": "https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Tunis-DATN/Stage-PFE---Automatisation-et-intelligence-artificielle-au-service-de-la-conformit-fiscale-des-entreprises_R-9733",
+      "eligibility": "Fin d'études ; permis à vérifier.",
+      "pay": "Non précisée",
+      "description": "Automatisation et IA.",
+      "deadline": "2027-01-13",
+      "access": "check",
+      "status": "Repérée",
+      "verified": "2026-12-16"
+    },
+    {
+      "id": "au-intern",
+      "company": "Union africaine",
+      "title": "Internship Programme — candidatures IT / Data",
+      "country": "Éthiopie",
+      "location": "Éthiopie",
+      "type": "Stage",
+      "field": "Programme généraliste",
+      "url": "https://jobs.au.int/job/Internship-Program/1506-fr_FR",
+      "source": "https://au.int/en/internships",
+      "eligibility": "Ressortissants États membres ; affectation Data non garantie.",
+      "pay": "Non rémunéré",
+      "description": "Programme généraliste.",
+      "deadline": "2026-12-31",
+      "access": "international",
+      "status": "Repérée",
+      "verified": "2026-12-16"
+    },
+    {
+      "id": "mtn-uganda",
+      "company": "MTN Uganda",
+      "title": "Graduate Trainee — Global Graduate Development Programme",
+      "country": "Ouganda",
+      "location": "Ouganda",
+      "type": "Graduate Program",
+      "field": "Data / Digital",
+      "url": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8039",
+      "source": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8039",
+      "eligibility": "Calendrier de diplôme strict et permis local à vérifier.",
+      "pay": "Non précisée",
+      "description": "Programme de développement des diplômés.",
+      "deadline": "",
+      "access": "check",
+      "status": "Repérée",
+      "verified": "2026-12-16"
+    },
+    {
+      "id": "climate-fellow",
+      "company": "Climate Risk Lab",
+      "title": "Data Science and Machine Learning Fellowship",
+      "country": "Afrique du Sud",
+      "location": "Afrique du Sud",
+      "type": "Recherche",
+      "field": "Data Science",
+      "url": "https://nithecs.ac.za/engagement/opportunities/external-opportunties/data-science-and-machine-learning-fellowship-climate-risk-lab-cape-town",
+      "source": "https://nithecs.ac.za/engagement/opportunities/external-opportunties/data-science-and-machine-learning-fellowship-climate-risk-lab-cape-town",
+      "eligibility": "Diplôme et permis à vérifier.",
+      "pay": "À vérifier",
+      "description": "Modélisation du risque climatique.",
+      "deadline": "",
+      "access": "check",
+      "status": "Repérée",
+      "verified": "2026-12-16"
+    }
+  ],
+  "watch": [
+    [
+      "Orange",
+      "Cameroun",
+      "https://orange.jobs/",
+      "Data et télécommunications"
+    ],
+    [
+      "MTN",
+      "Afrique",
+      "https://www.mtn.com/careers/",
+      "Graduate Programs"
+    ],
+    [
+      "BAD",
+      "Afrique",
+      "https://www.afdb.org/en/about-us/careers/internship-programme",
+      "Stages"
+    ],
+    [
+      "Union africaine",
+      "Afrique",
+      "https://jobs.au.int/",
+      "Stages et emplois"
+    ],
+    [
+      "AIMS",
+      "Afrique",
+      "https://nexteinstein.org/",
+      "Recherche et IA"
+    ],
+    [
+      "Google",
+      "Afrique",
+      "https://www.google.com/about/careers/applications/",
+      "IA et ingénierie"
+    ],
+    [
+      "IBM",
+      "Afrique",
+      "https://www.ibm.com/careers",
+      "Recherche et Data"
+    ],
+    [
+      "Microsoft",
+      "Afrique",
+      "https://careers.microsoft.com/",
+      "IA et Cloud"
+    ],
+    [
+      "Afreximbank",
+      "Afrique",
+      "https://www.afreximbank.com/",
+      "Banque et digital"
+    ],
+    [
+      "Emploi.cm",
+      "Cameroun",
+      "https://www.emploi.cm/",
+      "Offres locales"
+    ],
+    [
+      "African Languages Lab",
+      "Télétravail",
+      "https://www.africanlanguageslab.com/opportunities",
+      "IA et langues africaines"
+    ],
+    [
+      "LinkedIn",
+      "Afrique",
+      "https://www.linkedin.com/jobs/search/?keywords=Data%20Science%20Intern&location=Africa",
+      "Recherche d'offres"
+    ],
+    [
+      "Opportunities for Africans",
+      "Afrique",
+      "https://www.opportunitiesforafricans.com/",
+      "Programmes panafricains"
+    ],
+    [
+      "IndabaX Cameroon",
+      "Cameroun",
+      "https://www.indabaxcameroon.org/opportunities/",
+      "Recherche IA"
+    ]
+  ],
+  "boards": [
+    {
+      "company": "Moniepoint",
+      "provider": "greenhouse",
+      "slug": "moniepoint"
+    },
+    {
+      "company": "Canonical",
+      "provider": "greenhouse",
+      "slug": "canonical"
+    },
+    {
+      "company": "GiveDirectly",
+      "provider": "greenhouse",
+      "slug": "givedirectly"
+    },
+    {
+      "company": "Yassir",
+      "provider": "lever",
+      "slug": "Yassir"
+    },
+    {
+      "company": "M-KOPA",
+      "provider": "ashby",
+      "slug": "m-kopa"
+    }
+  ],
+  "report": [],
+  "lastRun": null,
+  "seedDate": "2026-12-16"
+}
